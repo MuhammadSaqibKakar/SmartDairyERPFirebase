@@ -1,24 +1,77 @@
-# smart_dairy_erp
+# Smart Dairy ERP — Firebase Edition
 
-A new Flutter project.
+A Flutter-based dairy farm management and sales automation system backed by Firebase services. The project was developed to centralize operational records, user workflows, reporting, and day-to-day dairy management in a single application.
 
-## Getting Started
+## 🚀 Core Capabilities
 
-This project is a starting point for a Flutter application.
+- Firebase-powered authentication and cloud data storage
+- Administrative and operational application areas
+- Structured dairy-farm records and management workflows
+- Charts and dashboard-style data presentation
+- Image/media handling with Firebase Storage
+- Shareable slip/document generation workflows
+- Responsive Flutter UI for supported platforms
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Flutter / Dart**
+- **Firebase Core**
+- **Firebase Authentication**
+- **Cloud Firestore**
+- **Firebase Storage**
+- **fl_chart** for visual reporting
+- **Shared Preferences** for local application preferences
+- **Image Picker** for media input
+- **Share Plus / Screenshot / Path Provider** for generated output workflows
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-........
-git reset --hard origin/main
-----
-flutter clean
+## 📁 Project Structure
+
+```text
+lib/
+├── admin/              # Administrative functionality
+├── core/               # Shared application/core logic
+├── screens/            # Application screens
+├── services/           # Firebase and application services
+├── widgets/            # Reusable UI components
+├── firebase_options.dart
+└── main.dart
+```
+
+## ▶️ Run Locally
+
+### Prerequisites
+
+- Flutter SDK compatible with Dart 3.10+
+- A configured Firebase project for the target platform
+
+### Install dependencies
+
+```bash
 flutter pub get
+```
+
+### Run
+
+```bash
+flutter run
+```
+
+For Flutter Web:
+
+```bash
 flutter run -d chrome
-------
-flutter emulators --launch Medium_Phone_API_36.1
+```
+
+## 🔐 Firebase Configuration
+
+This project uses Firebase Authentication, Firestore, and Storage. When adapting the application for another environment, generate and use the appropriate Firebase configuration for that project and ensure that Firestore/Storage security rules are configured for the intended access model.
+
+Do not commit private service-account credentials, signing keys, passwords, or other server-side secrets.
+
+## 🎓 Project Scope
+
+Smart Dairy ERP demonstrates practical use of Flutter and Firebase for a domain-specific management system, combining application UI, authentication, cloud persistence, media handling, reporting, and operational workflows.
+
+---
+
+**Academic software engineering project by Muhammad Saqib Kakar.**
